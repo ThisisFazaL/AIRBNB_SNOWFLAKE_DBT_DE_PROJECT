@@ -1,0 +1,16 @@
+sources:
+  - name: STAGING
+    database: AIRBNB  
+    schema: STAGING  
+    tables:
+      - name: listings
+      - name: bookings
+      - name: hosts
+
+  - name: BRONZE
+    database: AIRBNB  
+    schema: BRONZE  
+    tables:
+      - name: bronze_listings
+      - name: bronze_bookings
+      - name: bronze_hosts

@@ -177,23 +177,6 @@ Implemented:
 
 ---
 
-## 📷 Screenshots
-
-Add screenshots inside:
-
-```text
-assets/
-```
-
-Suggested:
-- Architecture diagram
-- Snowflake tables
-- dbt lineage graph
-- dbt run output
-- dbt docs
-
----
-
 ## 📚 Learnings
 
 Through this project I practiced:
@@ -207,19 +190,9 @@ Through this project I practiced:
 
 ---
 
-## 🙏 Acknowledgements
-
-This project was implemented as a hands-on learning project inspired by:
-
-https://youtu.be/3SZSDKEZqoA
-
-Special thanks to the creator for sharing the architecture and workflow concepts.
-
----
-
 ## 👨‍💻 Author
 
-Fazal Saiyed
+Fazal Syed
 
 GitHub:
 https://github.com/ThisisFazaL
